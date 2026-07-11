@@ -51,11 +51,10 @@ FutureMe OS is designed to help users stay focused on their future by connecting
 ### Charts
 - Chart.js / Recharts
 
----
+
 
 ## 📂 Project Structure
 
-```
 FutureMe-OS/
 │
 ├── client/
@@ -73,9 +72,6 @@ FutureMe-OS/
 │
 ├── README.md
 └── package.json
-```
-
----
 
 ## 🎯 How It Works
 
@@ -85,8 +81,6 @@ FutureMe-OS/
 4. Complete daily tasks and habits.
 5. Track your progress through analytics.
 6. Improve continuously with AI suggestions.
-
----
 
 ## 🚀 Future Enhancements
 
@@ -99,8 +93,6 @@ FutureMe-OS/
 - Cloud Sync
 - Wearable Device Integration
 
----
-
 ## 📸 Screenshots
 
 - Login Page
@@ -111,28 +103,12 @@ FutureMe-OS/
 - Analytics
 - Future Self Chat
 
----
-
 ## 🤝 Contributing
 
 Contributions are welcome! Feel free to fork this repository, create a new branch, and submit a pull request.
 
----
-
 ## 📜 License
 
 This project is licensed under the MIT License.
-
----
-
-## 👨‍💻 Developer
-
-**Mohd Zeeshan**
-
-GitHub: https://github.com/yourusername
-
-LinkedIn: https://linkedin.com/in/yourprofile
-
----
 
 ⭐ If you like this project, don't forget to give it a star!
