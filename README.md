@@ -43,11 +43,7 @@ FutureMe OS is designed to help users stay focused on their future by connecting
 
 ### Database
 - MongoDB
-- Mongoose
 
-### Authentication
-- JWT
-- bcrypt
 
 ### AI Integration
 - Google Gemini API / OpenAI API
@@ -102,33 +98,6 @@ FutureMe-OS/
 - AI Resume Builder
 - Cloud Sync
 - Wearable Device Integration
-
----
-
-## 💻 Installation
-
-```bash
-# Clone repository
-git clone https://github.com/yourusername/FutureMe-OS.git
-
-# Navigate into project
-cd FutureMe-OS
-
-# Install frontend
-cd client
-npm install
-
-# Install backend
-cd ../server
-npm install
-
-# Start backend
-npm run dev
-
-# Start frontend
-cd ../client
-npm start
-```
 
 ---
 
