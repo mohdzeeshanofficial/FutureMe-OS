@@ -53,25 +53,6 @@ FutureMe OS is designed to help users stay focused on their future by connecting
 
 
 
-## 📂 Project Structure
-
-FutureMe-OS/
-│
-├── client/
-│   ├── src/
-│   ├── public/
-│   └── package.json
-│
-├── server/
-│   ├── controllers/
-│   ├── models/
-│   ├── routes/
-│   ├── middleware/
-│   ├── config/
-│   └── server.js
-│
-├── README.md
-└── package.json
 
 ## 🎯 How It Works
 
